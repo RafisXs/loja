@@ -9,6 +9,12 @@ http://localhost:3000
 
 ## Swagger
 
+Para subir a API com o atalho do Swagger:
+
+```bash
+npm run swagger
+```
+
 Documentacao interativa:
 
 ```http
@@ -197,4 +203,5 @@ Resposta quando o pedido nao existe:
   "message": "Pedido nao encontrado."
 }
 ```
+
 

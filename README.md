@@ -103,6 +103,12 @@ http://localhost:3000
 
 ## Swagger
 
+Para subir a API e acessar o Swagger, voce tambem pode rodar:
+
+```bash
+npm run swagger
+```
+
 A documentacao interativa da API fica em:
 
 ```text
@@ -189,4 +195,5 @@ DELETE /api/pedidos/:id
 A exclusao remove primeiro os registros do pedido em `produtos_pedidos` e depois remove o pedido em `pedidos`.
 
 Veja mais exemplos no arquivo `ROTAS.md`.
+
 
